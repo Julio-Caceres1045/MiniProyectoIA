@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIFA World Cup Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>FIFA World Cup Admin & AI Assistant</h1>
+    </header>
+
+    <main class="container">
+        <section class="panel">
+            <h2>Gestión del Torneo</h2>
+            <p>Panel de administración de partidos, selecciones y estadísticas.</p>
+            <button onclick="alert('Cargando partidos...')">Ver Partidos Programados</button>
+        </section>
+
+        <section class="panel chat-panel">
+            <h2>Asistente de IA FIFA</h2>
+            <div id="chat-box" class="chat-box"></div>
+            <div class="chat-input">
+                <input type="text" id="user-input" placeholder="Pregunta sobre partidos, estadios...">
+                <button onclick="enviarPregunta()">Enviar</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
